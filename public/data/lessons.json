@@ -1,0 +1,62 @@
+[
+  {
+    "id": "murphy-01",
+    "book": "English Grammar in Use",
+    "title": "Present and past",
+    "subtitle": "Membicarakan kegiatan sekarang dan dulu",
+    "intro": "Dalam bahasa Indonesia, kata ‘belajar’ tetap sama dalam ‘biasanya belajar’, ‘sedang belajar’, dan ‘kemarin belajar’. Dalam bahasa Inggris, bentuk kata kerjanya ikut berubah. Mulailah dengan dua pertanyaan. Kapan peristiwanya terjadi? Apakah kita melihat kegiatan itu sebagai kebiasaan, sebagai satu peristiwa utuh, atau saat kegiatan itu sedang berlangsung? Dalam pola berikut, S berarti subjek, V1 bentuk dasar kata kerja, dan V2 bentuk lampau.",
+    "patterns": [
+      {
+        "name": "Present simple",
+        "use": "Untuk rutinitas, fakta, dan keadaan yang berlaku sekarang. He, she, it serta nama satu orang memakai akhiran -s atau -es dalam pernyataan positif. Khusus be, gunakan am/is/are, tambahkan not untuk menyangkal, dan pindahkan am/is/are ke depan subjek untuk bertanya.",
+        "positive": "S + V1 (he/she/it: V1-s/-es)",
+        "negative": "S + do/does not + V1",
+        "question": "Do/Does + S + V1?"
+      },
+      {
+        "name": "Present continuous",
+        "use": "Untuk kegiatan yang sedang berlangsung saat ini atau selama periode sementara di sekitar sekarang. Orang yang sedang menyiapkan ujian bulan ini bisa saja sedang makan ketika kita membicarakannya. Pakai am untuk I, is untuk he/she/it, dan are untuk you/we/they.",
+        "positive": "S + am/is/are + V-ing",
+        "negative": "S + am/is/are + not + V-ing",
+        "question": "Am/Is/Are + S + V-ing?"
+      },
+      {
+        "name": "Past simple",
+        "use": "Untuk kejadian yang kita ceritakan sebagai satu kesatuan pada waktu lampau. Banyak V2 berakhiran -ed, tetapi beberapa berubah bentuk, seperti buy → bought. Khusus be, gunakan was/were, bentuk negatif was not/were not, atau pertanyaan Was/Were + S …?",
+        "positive": "S + V2",
+        "negative": "S + did not + V1",
+        "question": "Did + S + V1?"
+      },
+      {
+        "name": "Past continuous",
+        "use": "Untuk melihat kegiatan dari satu titik di masa lalu, ketika kegiatan itu masih berlangsung. Dalam cerita, bentuk ini bisa menjadi latar untuk kejadian lain. I/he/she/it memakai was, sedangkan you/we/they memakai were.",
+        "positive": "S + was/were + V-ing",
+        "negative": "S + was/were + not + V-ing",
+        "question": "Was/Were + S + V-ing?"
+      }
+    ],
+    "examples": [
+      {"en":"Mira studies at the library every Friday.","id":"Setiap Jumat, Mira belajar di perpustakaan."},
+      {"en":"Mira is studying at home this week.","id":"Minggu ini Mira belajar di rumah."},
+      {"en":"Does your brother make breakfast on Sundays?","id":"Apakah kakak laki-lakimu biasa membuat sarapan pada hari Minggu?"},
+      {"en":"We aren't using the projector today.","id":"Hari ini kami tidak menggunakan proyektor."},
+      {"en":"I bought a notebook after class yesterday.","id":"Kemarin saya membeli buku catatan sepulang kuliah."},
+      {"en":"Did you find your ticket?","id":"Apakah kamu berhasil menemukan tiketmu?"},
+      {"en":"At eight last night, I was drawing a map.","id":"Tadi malam pukul delapan, saya sedang menggambar peta."},
+      {"en":"We were drawing the last street when the lights went out.","id":"Kami sedang menggambar jalan terakhir ketika listrik padam."}
+    ],
+    "errors": [
+      {"wrong":"Does Mira studies here?","right":"Does Mira study here?","why":"Does sudah menunjukkan subjek orang ketiga tunggal. Kembalikan kata kerja utama ke bentuk dasar study."},
+      {"wrong":"I drawing a map now.","right":"I am drawing a map now.","why":"Bentuk continuous perlu kata kerja bantu be. Pasangan untuk I pada waktu sekarang adalah am."},
+      {"wrong":"We didn't bought a ticket.","right":"We didn't buy a ticket.","why":"Did sudah menandai waktu lampau. Gunakan buy setelah didn't."},
+      {"wrong":"I am knowing the answer.","right":"I know the answer.","why":"Know menyatakan keadaan mengetahui sesuatu. Untuk makna ini, present simple tetap tepat meski kamu sedang membicarakan saat ini."}
+    ],
+    "summary": [
+      "Pilih present simple untuk kebiasaan dan keadaan. Pilih present continuous untuk kegiatan yang sedang berlangsung atau bersifat sementara.",
+      "Past simple menceritakan apa yang terjadi. Past continuous memperlihatkan apa yang sedang berlangsung pada waktu itu.",
+      "Untuk kata kerja seperti study atau buy, gunakan bentuk dasar setelah do, does, atau did.",
+      "Periksa pasangan subjek dengan be sebelum menambahkan kata kerja berakhiran -ing."
+    ],
+    "source": "English Grammar in Use, Raymond Murphy, edisi kelima, Unit 1–6 (halaman buku 2–13). Penjelasan dan contoh disusun khusus untuk Lingua Glass."
+  }
+]

@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS accounts(id TEXT PRIMARY KEY,name TEXT NOT NULL,lookup TEXT NOT NULL UNIQUE,role TEXT NOT NULL,active INTEGER NOT NULL DEFAULT 1,created TEXT NOT NULL,last TEXT,salt TEXT NOT NULL,hash TEXT NOT NULL,tag TEXT,rotate INTEGER NOT NULL DEFAULT 0);
+--> statement-breakpoint
+CREATE UNIQUE INDEX IF NOT EXISTS active_keys ON accounts(tag) WHERE active=1;
+--> statement-breakpoint
+CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY,uid TEXT NOT NULL,expires INTEGER NOT NULL);
+--> statement-breakpoint
+CREATE TABLE IF NOT EXISTS attempts(id TEXT PRIMARY KEY,n INTEGER NOT NULL,until_ms INTEGER NOT NULL);
+--> statement-breakpoint
+CREATE TABLE IF NOT EXISTS progress(uid TEXT NOT NULL,k TEXT NOT NULL,v TEXT NOT NULL,PRIMARY KEY(uid,k));
+--> statement-breakpoint
+CREATE TABLE IF NOT EXISTS setup(id TEXT PRIMARY KEY,v TEXT NOT NULL);
